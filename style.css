@@ -18,6 +18,9 @@ body{
     background-color: #ffffffea;
     position: relative;
     overflow:hidden;
+    @media (max-width: 768px){
+        width: 90%;
+    }
 }
 
 .frame .road{
